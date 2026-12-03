@@ -1,6 +1,6 @@
 <div align="center">
   <br>
-  <img src="./assets/icon.png" alt="TendiesWallpaper icon" width="112">
+  <img src="./assets/tendieswallpaper.png" alt="TendiesWallpaper" width="112">
   <br>
   <h1>TendiesWallpaper</h1>
   <p><strong>Animated Lock Screen wallpapers, written straight from your iPhone.</strong></p>
@@ -53,4 +53,4 @@ two-step setup (free LocalDevVPN + one pairing). After that, applying a wallpape
 
 ---
 
-<sub>TendiesWallpaper is licensed under GPLv3. Builds are provided as-is — back up your device before installing. Not affiliated with Apple Inc.</sub>
+<sub>Use of TendiesWallpaper is governed by its End User License Agreement (EULA). Builds are provided as-is — back up your device before installing. Not affiliated with Apple Inc.</sub>
