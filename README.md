@@ -34,6 +34,27 @@ written but never show up.
 
 ---
 
+## Subscribe to the source
+
+Add the official source to your sideloading app to install and receive updates without downloading the
+IPA by hand:
+
+<p>
+<a href="https://altdirect.app/?url=https%3A%2F%2Ftendieswallpaper.com%2Fapi%2Fsideloading-store%2Fapps.json&r=sidestore"><img alt="Add to SideStore" src="https://img.shields.io/badge/Add%20to-SideStore-7C3AED?style=for-the-badge"></a>
+<a href="https://altdirect.app/?url=https%3A%2F%2Ftendieswallpaper.com%2Fapi%2Fsideloading-store%2Falt-store.json&r=altstore"><img alt="Add to AltStore" src="https://img.shields.io/badge/Add%20to-AltStore-0284C7?style=for-the-badge"></a>
+<a href="https://altdirect.app/?url=https%3A%2F%2Ftendieswallpaper.com%2Fapi%2Fsideloading-store%2Fapps.json&r=feather"><img alt="Add to Feather" src="https://img.shields.io/badge/Add%20to-Feather-EC4899?style=for-the-badge"></a>
+<a href="https://altdirect.app/?url=https%3A%2F%2Ftendieswallpaper.com%2Fapi%2Fsideloading-store%2Fapps.json&r=trollapps"><img alt="Add to TrollApps" src="https://img.shields.io/badge/Add%20to-TrollApps-111827?style=for-the-badge"></a>
+<a href="https://altdirect.app/?url=https%3A%2F%2Ftendieswallpaper.com%2Fapi%2Fsideloading-store%2Fapps.json&r=livecontainer"><img alt="Add to LiveContainer" src="https://img.shields.io/badge/Add%20to-LiveContainer-0EA5E9?style=for-the-badge"></a>
+</p>
+
+Or copy the source address and add it by hand:
+
+- **Official direct source** (SideStore / AltStore / Feather / TrollApps / LiveContainer): `https://tendieswallpaper.com/api/sideloading-store/apps.json`
+- **AltStore-specific source**: `https://tendieswallpaper.com/api/sideloading-store/alt-store.json`
+- **ESign (轻松签) source**: `https://tendieswallpaper.com/api/sideloading-store/esign.json`
+
+---
+
 ## Install
 
 In short: sign the IPA → install and trust the developer profile → open the app and finish its
